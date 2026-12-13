@@ -311,6 +311,38 @@
       color: #f7f5ee;
     }
     .lg-hero .lg-promise span { color: var(--forest); }
+    .lg-hero-side {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 16px;
+      min-width: 0;
+      padding-right: 36px;
+    }
+    .lg-hero-side .lg-promise { margin: 0; }
+    .lg-how-it-works {
+      border: 1px solid rgba(36, 70, 56, 0.15);
+      border-radius: 14px;
+      background: rgba(255,255,255,0.78);
+      padding: 22px 24px;
+    }
+    .lg-how-it-works h2 {
+      margin-bottom: 12px;
+      color: var(--forest);
+      font: 500 24px/1.2 Georgia, serif;
+    }
+    .lg-how-it-works ol {
+      margin: 0;
+      padding-left: 20px;
+      color: #536258;
+      font: 14px/1.55 Arial, sans-serif;
+    }
+    .lg-how-it-works li + li { margin-top: 9px; }
+    .lg-how-it-works .recommendation {
+      margin-top: 12px;
+      color: var(--forest);
+      font-weight: 700;
+    }
 
     .lg-footer {
       padding: 25px 7%;
@@ -353,6 +385,7 @@
 
     @media (max-width: 768px) {
       .lg-hero, .lg-mission { grid-template-columns: 1fr; }
+      .lg-hero-side { padding: 0 16px 32px; }
       .lg-links { display: none; }
       .lg-copy { padding-top: 48px; padding-bottom: 48px; }
       .btn { width: 100%; text-align: center; }
@@ -380,9 +413,20 @@
                 </div>
                 <div class="lg-tagline"><span><strong>Every plant sold.</strong><br>Every dollar given.</span></div>
             </div>
-            <div class="lg-promise">
-                <strong>100%</strong>
-                <span><b>of plant sale proceeds donated to Hunger at Home</b></span>
+            <div class="lg-hero-side">
+                <div class="lg-promise">
+                    <strong>100%</strong>
+                    <span><b>of plant sale proceeds donated to Hunger at Home</b></span>
+                </div>
+                <div class="lg-how-it-works">
+                    <h2>How it works</h2>
+                    <ol>
+                        <li>Check out the Plant Catalog. Contact us to choose anything you like.</li>
+                        <li>Donate to a charity you choose. If you do not have one, join this cause through Hunger at Home.</li>
+                        <li>You do not pay us; you donate directly to the charity.</li>
+                    </ol>
+                    <p class="recommendation">Do not know how much to donate? We have recommended a donation amount.</p>
+                </div>
             </div>
         </div>
         <section class="lg-mission" id="purpose">
