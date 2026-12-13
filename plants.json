@@ -29,6 +29,7 @@
     "donation": 50,
     "Care": "Full sun, low to moderate water once rooted",
     "pictures": {
+      "1": "pictures/Avacado-Tree-1.jpg"
     }
   },
   {
@@ -93,14 +94,12 @@
       "1": "pictures/ice-berg-rose-from-garden-view.jpg"    }
   },
   {
-    "category": "Assorted Flowers of the Day - Arrangement in a vase",
+    "category": "Fresh Flower Arrangement - Small",
     "categoryOrder": 2,
     "plantOrder": 1,
     "id": "Small-Flower-Vase",
     "name": "Small Assorted Flowers of the Day",
     "pic": "pictures/small-pot-arrangement-2.jpg",
-    "description": "A small size of seasonal arrangement of assorted flowers picked from the garden.",
-    "Symbolism & Meanings": "Often associated with joy, appreciation, and celebration; meanings vary with the flowers included.",
     "What you get for your money": "A charming, small seasonal arrangement in a 6-inch vase. We handpick a fresh mix of whatever beautiful blooms are currently thriving in the garden!",
     "pictures": {
       "1": "pictures/Small-FlowerVase-1.jpg",
@@ -108,7 +107,8 @@
       "3": "pictures/Small-FlowerVase-3.jpg",
       "4": "pictures/small-pot-arrangement-1.jpg",
       "5": "pictures/small-pot-arrangement-2.jpg",
-      "6": "pictures/small-pot-arrangement-3.jpg"
+      "6": "pictures/small-pot-arrangement-3.jpg",
+      "7": "pictures/Small-FlowerVase-4.JPG"
     },
     "donation": 15,
     "marketReference": {
@@ -118,19 +118,22 @@
     "Care": "Just make sure it has adequate water and is kept in a cool, indoor light"
   },
   {
-    "category": "Assorted Flowers of the Day - Arrangement in a vase",
+    "category": "Fresh Flower Arrangement - Medium",
     "categoryOrder": 2,
     "plantOrder": 2,
     "id": "Medium-Flower-Vase",
     "name": "Medium Assorted Flowers of the Day",
-    "pic": "pictures/Medium-FlowerVase-1.png",
-    "description": "A medium size seasonal arrangement of assorted flowers hand picked from the garden arranged in a vase",
-    "Symbolism & Meanings": "Often associated with joy, appreciation, and celebration; meanings vary with the flowers included.",
-    "What you get for your money": "A medium seasonal flower arrangement in a 12-inch vase.",
+    "pic": "pictures/medium-pot-arrangement-5.jpg",
+    "What you get for your money": "We handpick a fresh mix of whatever beautiful blooms are currently thriving in the nature!",
     "pictures": {
-      "1": "pictures/Medium-Vase-1.jpg",
-      "2": "pictures/Medium-FlowerVase-1.png",
-      "3": "pictures/medium-pot-arrangement-1.jpeg"
+      "1": "pictures/Medium-FlowerVase-1.jpg",
+      "2": "pictures/Medium-Vase-1.jpg",
+      "3": "pictures/medium-pot-arrangement-1.jpeg",
+      "4": "pictures/medium-pot-arrangement-2.JPG",
+      "5": "pictures/medium-pot-arrangement-3.jpg",
+      "6": "pictures/medium-pot-arrangement-5.jpg",
+      "7": "pictures/medium-pot-arrangement-6.jpg",
+      "8": "pictures/medium-pot-arrangement-7.jpg"
     },
     "donation": 30,
     "marketReference": {
@@ -142,19 +145,25 @@
     "Care": "Just make sure it has adequate water and is kept in a cool, indoor light"
   },
   {
-    "category": "Assorted Flowers of the Day - Arrangement in a vase",
+    "category": "Fresh Flower Arrangement - Large",
     "categoryOrder": 2,
     "plantOrder": 3,
     "id": "Large-Flower-Vase",
     "name": "Large Assorted Flowers of the Day",
-    "pic": "pictures/large-pot-arrangement-1.jpg",
+    "pic": "pictures/large-pot-arrangement-5.jpg",
     "description": "A large size of seasonal arrangement of assorted flowers picked from the garden.",
     "Symbolism & Meanings": "Often associated with joy, appreciation, and celebration; meanings vary with the flowers included.",
     "What you get for your money": "A large seasonal flower arrangement in a 12-inch vase.",
     "pictures": {
       "1": "pictures/large-pot-arrangement-1.jpg",
       "2": "pictures/large-pot-arrangement-2.jpg",
-      "3": "pictures/large-pot-arrangement-3.jpg"
+      "3": "pictures/large-pot-arrangement-3.jpg",
+      "4": "pictures/large-pot-arrangement-4.jpg",
+      "5": "pictures/large-pot-arrangement-5.jpg",
+      "6": "pictures/large-pot-arrangement-6.jpg",
+      "7": "pictures/large-pot-arrangement-7.jpg",
+      "8": "pictures/large-pot-arrangement-8.jpg",
+      "9": "pictures/large-pot-arrangement-9.jpg" 
     },
     "donation": 40,
     "marketReference": {
